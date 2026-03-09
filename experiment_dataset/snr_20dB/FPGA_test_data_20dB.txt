@@ -1,0 +1,93 @@
+Read data from OK! File index: 0
+Detected Target! target_num = 1, target_power = 46842663 ,noise = 330481,range = 16, vel = 29
+Detected Target! target_num = 2, target_power = 29921352 ,noise = 377162,range = 24, vel = 15
+Detected Target! target_num = 3, target_power = 34357189 ,noise = 275817,range = 24, vel = 48
+Detected Target! target_num = 4, target_power = 36944812 ,noise = 300297,range = 29, vel = 50
+Detected Target! target_num = 5, target_power = 39969048 ,noise = 405601,range = 66, vel = 73
+Detected Target! target_num = 6, target_power = 46842663 ,noise = 330481,range = 16, vel = 29
+Detected Target! target_num = 7, target_power = 29921352 ,noise = 377162,range = 24, vel = 15
+Detected Target! target_num = 8, target_power = 34357189 ,noise = 275817,range = 24, vel = 48
+Detected Target! target_num = 9, target_power = 36944812 ,noise = 300297,range = 29, vel = 50
+Read data from OK! File index: 1
+Detected Target! target_num = 10, target_power = 44844713 ,noise = 236966,range = 3, vel = 17
+Detected Target! target_num = 11, target_power = 34809031 ,noise = 408468,range = 36, vel = 46
+Detected Target! target_num = 12, target_power = 39472941 ,noise = 329259,range = 38, vel = 28
+Detected Target! target_num = 13, target_power = 37909942 ,noise = 389534,range = 46, vel = 12
+Detected Target! target_num = 14, target_power = 33099456 ,noise = 466786,range = 116, vel = 53
+Detected Target! target_num = 15, target_power = 44844713 ,noise = 236966,range = 3, vel = 17
+Detected Target! target_num = 16, target_power = 34809031 ,noise = 408468,range = 36, vel = 46
+Detected Target! target_num = 17, target_power = 39472941 ,noise = 329259,range = 38, vel = 28
+Detected Target! target_num = 18, target_power = 37909942 ,noise = 389534,range = 46, vel = 12
+Read data from OK! File index: 2
+Detected Target! target_num = 19, target_power = 28979743 ,noise = 217871,range = 33, vel = 82
+Detected Target! target_num = 20, target_power = 33682870 ,noise = 356885,range = 67, vel = 86
+Detected Target! target_num = 21, target_power = 35041567 ,noise = 408457,range = 80, vel = 72
+Detected Target! target_num = 22, target_power = 34895345 ,noise = 412470,range = 97, vel = 83
+Detected Target! target_num = 23, target_power = 34675064 ,noise = 295658,range = 110, vel = 57
+Detected Target! target_num = 24, target_power = 28979743 ,noise = 217871,range = 33, vel = 82
+Read data from OK! File index: 3
+Detected Target! target_num = 25, target_power = 32630553 ,noise = 397888,range = 17, vel = 12
+Detected Target! target_num = 26, target_power = 35285291 ,noise = 324645,range = 25, vel = 25
+Detected Target! target_num = 27, target_power = 34143197 ,noise = 353191,range = 55, vel = 40
+Detected Target! target_num = 28, target_power = 31503852 ,noise = 281387,range = 97, vel = 30
+Detected Target! target_num = 29, target_power = 37473149 ,noise = 335878,range = 120, vel = 70
+Detected Target! target_num = 30, target_power = 32630553 ,noise = 397888,range = 17, vel = 12
+Detected Target! target_num = 31, target_power = 35285291 ,noise = 324645,range = 25, vel = 25
+Detected Target! target_num = 32, target_power = 34143197 ,noise = 353191,range = 55, vel = 40
+Read data from OK! File index: 4
+Detected Target! target_num = 33, target_power = 38091077 ,noise = 458304,range = 8, vel = 90
+Detected Target! target_num = 34, target_power = 32231390 ,noise = 372467,range = 29, vel = 23
+Detected Target! target_num = 35, target_power = 39378027 ,noise = 268517,range = 31, vel = 15
+Detected Target! target_num = 36, target_power = 41073133 ,noise = 1639440,range = 105, vel = 53
+Detected Target! target_num = 37, target_power = 38091077 ,noise = 458304,range = 8, vel = 90
+Detected Target! target_num = 38, target_power = 32231390 ,noise = 372467,range = 29, vel = 23
+Detected Target! target_num = 39, target_power = 39378027 ,noise = 268517,range = 31, vel = 15
+Read data from OK! File index: 5
+Detected Target! target_num = 40, target_power = 41900917 ,noise = 378635,range = 26, vel = 77
+Detected Target! target_num = 41, target_power = 30358851 ,noise = 394353,range = 32, vel = 82
+Detected Target! target_num = 42, target_power = 42210647 ,noise = 531616,range = 48, vel = 64
+Detected Target! target_num = 43, target_power = 29693788 ,noise = 324418,range = 60, vel = 19
+Detected Target! target_num = 44, target_power = 36002933 ,noise = 326234,range = 63, vel = 52
+Detected Target! target_num = 45, target_power = 41900917 ,noise = 378635,range = 26, vel = 77
+Detected Target! target_num = 46, target_power = 30358851 ,noise = 394353,range = 32, vel = 82
+Detected Target! target_num = 47, target_power = 42210647 ,noise = 531616,range = 48, vel = 64
+Detected Target! target_num = 48, target_power = 29693788 ,noise = 324418,range = 60, vel = 19
+Detected Target! target_num = 49, target_power = 36002933 ,noise = 326234,range = 63, vel = 52
+Read data from OK! File index: 6
+Detected Target! target_num = 50, target_power = 45030746 ,noise = 343153,range = 43, vel = 35
+Detected Target! target_num = 51, target_power = 38310465 ,noise = 410870,range = 66, vel = 21
+Detected Target! target_num = 52, target_power = 33346918 ,noise = 497804,range = 71, vel = 78
+Detected Target! target_num = 53, target_power = 33819634 ,noise = 351204,range = 114, vel = 72
+Detected Target! target_num = 54, target_power = 44510781 ,noise = 326331,range = 115, vel = 37
+Detected Target! target_num = 55, target_power = 45030746 ,noise = 343153,range = 43, vel = 35
+Read data from OK! File index: 7
+Detected Target! target_num = 56, target_power = 34178871 ,noise = 263260,range = 5, vel = 18
+Detected Target! target_num = 57, target_power = 28926295 ,noise = 197344,range = 17, vel = 67
+Detected Target! target_num = 58, target_power = 38945587 ,noise = 525737,range = 30, vel = 74
+Detected Target! target_num = 59, target_power = 37990582 ,noise = 284716,range = 36, vel = 47
+Detected Target! target_num = 60, target_power = 34839889 ,noise = 378682,range = 82, vel = 24
+Detected Target! target_num = 61, target_power = 34178871 ,noise = 263260,range = 5, vel = 18
+Detected Target! target_num = 62, target_power = 28926295 ,noise = 197344,range = 17, vel = 67
+Detected Target! target_num = 63, target_power = 38945587 ,noise = 525737,range = 30, vel = 74
+Detected Target! target_num = 64, target_power = 37990582 ,noise = 284716,range = 36, vel = 47
+Read data from OK! File index: 8
+Detected Target! target_num = 65, target_power = 35856185 ,noise = 380538,range = 21, vel = 8
+Detected Target! target_num = 66, target_power = 31846368 ,noise = 258163,range = 29, vel = 26
+Detected Target! target_num = 67, target_power = 35807073 ,noise = 329241,range = 36, vel = 14
+Detected Target! target_num = 68, target_power = 28130888 ,noise = 325314,range = 41, vel = 9
+Detected Target! target_num = 69, target_power = 30399320 ,noise = 307594,range = 45, vel = 52
+Detected Target! target_num = 70, target_power = 35856185 ,noise = 380538,range = 21, vel = 8
+Detected Target! target_num = 71, target_power = 31846368 ,noise = 258163,range = 29, vel = 26
+Detected Target! target_num = 72, target_power = 35807073 ,noise = 329241,range = 36, vel = 14
+Detected Target! target_num = 73, target_power = 28130888 ,noise = 325314,range = 41, vel = 9
+Detected Target! target_num = 74, target_power = 30399320 ,noise = 307594,range = 45, vel = 52
+Read data from OK! File index: 9
+Detected Target! target_num = 75, target_power = 31195705 ,noise = 456675,range = 7, vel = 20
+Detected Target! target_num = 76, target_power = 35166412 ,noise = 332316,range = 20, vel = 60
+Detected Target! target_num = 77, target_power = 33102925 ,noise = 464562,range = 23, vel = 2
+Detected Target! target_num = 78, target_power = 36316489 ,noise = 367757,range = 35, vel = 60
+Detected Target! target_num = 79, target_power = 31949217 ,noise = 212597,range = 118, vel = 14
+Detected Target! target_num = 80, target_power = 31195705 ,noise = 456675,range = 7, vel = 20
+Detected Target! target_num = 81, target_power = 35166412 ,noise = 332316,range = 20, vel = 60
+Detected Target! target_num = 82, target_power = 33102925 ,noise = 464562,range = 23, vel = 2
+Detected Target! target_num = 83, target_power = 36316489 ,noise = 367757,range = 35, vel = 60
